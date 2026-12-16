@@ -28,7 +28,7 @@
         {% if trash %}
             <p class="m-0 text-small text-muted" data-trash-purge>{{ 'tags.trash.purge'|trans({days: days}) }}</p>
         {% endif %}
-        <twig:Ui:DataTable :caption="'tags.title'|trans" :columns="t.columns" :rows="t.rows" :resizable="true" :widthsParam="t.widthsParam" :actionToken="csrf_token(constant('Foresi\\Tags\\Infrastructure\\Controller\\TagController::TOKEN'))">
+        <twig:Ui:DataTable :caption="'tags.title'|trans" :columns="t.columns" :rows="t.rows" :resizable="true" :widthsParam="t.widthsParam" :actionToken="csrf_token(constant('Foresi\\Tags\\Integration\\Ui\\Controller\\TagController::TOKEN'))">
             <twig:block name="empty">
                 {% if trash and not t.filtered %}
                     <twig:Ui:EmptyState icon="trash-2" :title="'tags.trash.empty_title'|trans" :text="'tags.trash.empty'|trans" />

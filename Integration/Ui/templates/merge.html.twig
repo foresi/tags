@@ -15,7 +15,7 @@
 
 {% block dialog_body %}
     <form method="post" id="tag-merge-form" action="{{ path('tags_tag_merge', {id: tag.id}) }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Tags\\Infrastructure\\Controller\\TagController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Tags\\Integration\\Ui\\Controller\\TagController::TOKEN')) }}">
         {% if errors.form is defined %}
             <twig:Ui:Alert tone="error" tabindex="-1" data-error-summary autofocus>{{ errors.form }}</twig:Ui:Alert>
         {% endif %}

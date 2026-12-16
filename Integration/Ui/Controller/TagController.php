@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Tags\Infrastructure\Controller;
+namespace Foresi\Tags\Integration\Ui\Controller;
 
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Application\View\ViewFilter;
@@ -26,10 +26,10 @@ use Foresi\Tags\Application\TagWrites;
 use Foresi\Tags\Application\View\TagLists;
 use Foresi\Tags\Domain\Tag;
 use Foresi\Tags\Domain\TagColour;
-use Foresi\Tags\Infrastructure\Column\TagColumns;
+use Foresi\Tags\Integration\Ui\Column\TagColumns;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\Opens;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ListTable;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
@@ -59,7 +59,7 @@ final class TagController extends AbstractController
         private readonly TagsAccess $access,
         private readonly TranslatorInterface $translator,
         private readonly TagLists $lists,
-        private readonly ListTable $listTable,
+        private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
     ) {
     }

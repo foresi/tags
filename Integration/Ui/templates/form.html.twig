@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="tag-form" action="{{ action }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Tags\\Infrastructure\\Controller\\TagController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Tags\\Integration\\Ui\\Controller\\TagController::TOKEN')) }}">
         {% if errors is not empty %}
             <twig:Ui:Alert tone="error" tabindex="-1" data-error-summary :autofocus="errors.form is defined">
                 <p class="m-0 mb-1 font-semibold">{{ 'tags.errors_title'|trans }}</p>

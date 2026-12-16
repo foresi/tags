@@ -6,10 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Tags\Infrastructure\Navigation;
+namespace Foresi\Tags\Integration\Ui\Navigation;
 
 use Foresi\Tags\Application\TagsAccess;
-use Foresi\Tags\Infrastructure\Controller\TagController;
+use Foresi\Tags\Integration\Ui\Controller\TagController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;
 use Foresi\Ui\Contract\Navigation\NavigationItem;

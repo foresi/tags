@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Tags\Infrastructure\Controller;
+namespace Foresi\Tags\Integration\Ui\Controller;
 
 use Foresi\Identity\Application\OpenToGuest;
 use Foresi\Shared\Domain\Id;

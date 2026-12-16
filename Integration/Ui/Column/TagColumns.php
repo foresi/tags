@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Tags\Infrastructure\Column;
+namespace Foresi\Tags\Integration\Ui\Column;
 
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Tags\Application\TagSummary;
